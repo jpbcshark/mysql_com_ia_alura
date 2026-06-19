@@ -1,0 +1,64 @@
+-- =================================
+Preciso de ajuda para criar uma procedure que matricule alunos em um curso com base nos seguintes critérios:
+
+Estrutura das Tabelas:
+
+Tabela cursos
+
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela matriculas
+
+`id_matricula` INT,
+`id_curso` INT,
+`id_aluno` INT,
+`data_matricula` DATE,
+`tipo_matricula` VARCHAR(20)
+
+Tabela alunos
+
+`id_aluno` INT,
+`nome` VARCHAR(100),
+`email` VARCHAR(100)
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_nome (campo da tabela alunos
+p_nome_curso (campo da tabela cursos)
+p_data_matricula (campo da tabela matriculas)
+p_tipo_matricula (campo da tabela matriculas)
+
+Comportamento Esperado:
+
+Buscar o ID do Aluno:
+
+Identificar o id_aluno na tabela alunos com base no parâmetro nome.
+Se o aluno não existir: Encerrar a procedure exibindo a mensagem: "Aluno não cadastrado".
+
+Buscar o ID do Curso:
+
+Identificar o id_curso na tabela cursos com base no parâmetro nome_curso.
+Se o curso não existir: Encerrar a procedure exibindo a mensagem: "Curso não cadastrado".
+
+Verificar a Matrícula Existente:
+
+Com os valores de id_curso e id_aluno, verificar se já existe uma matrícula para os mesmos IDs com a mesma data_matricula na tabela matriculas.
+Se existir: Encerrar a procedure exibindo a mensagem: "Matrícula já efetuada".
+
+Registrar a Matrícula:
+
+Se os dados forem válidos e não houver matrícula existente:
+
+Inserir os campos id_curso, id_aluno, data_matricula, e tipo_matricula na tabela matriculas.
+Exibir a mensagem: "Matrícula efetuada com sucesso".
+
+Objetivo:
+
+Garantir que as inclusões de matrículas respeitem a integridade referencial do modelo de dados da escola BitByte, impedindo inconsistências entre os registros.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =======================================

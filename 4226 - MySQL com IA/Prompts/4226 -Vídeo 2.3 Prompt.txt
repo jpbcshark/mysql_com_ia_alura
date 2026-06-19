@@ -1,0 +1,47 @@
+-- =======================
+No prompt anterior, criamos uma procedure para atualizar tanto o curso quanto a seção. Agora, quero criar uma procedure que atualize apenas as seções.
+
+Estrutura das Tabelas:
+
+Tabela Cursos:
+
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela Seções:
+
+`id_secao` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_nome_curso (campo da tabela Cursos)
+p_titulo, p_descricao, p_numero_secao (campos da tabela Seções)
+
+Comportamento Esperado: Buscar o id_curso na tabela Cursos usando o parâmetro nome_curso:
+
+Se não existir: Encerrar a procedure com a mensagem "Curso não existente".
+Se existir: Salvar o id_curso em uma variável para as próximas operações.
+
+Buscar na tabela Seções se existe um registro com o mesmo titulo e id_curso:
+
+Se existir: Atualizar o registro com os novos valores de descricao e numero_secao.
+Se não existir: Inserir um novo registro com os valores de id_curso, titulo, descricao e numero_secao.
+
+Mensagens de Retorno:
+
+"Curso não existente": Quando o curso não é encontrado.
+"Incluido uma seção": Quando a seção não existe e é criada.
+"Alterado uma seção": Quando a seção já existe e é atualizada.
+
+Objetivo:
+
+A mensagem apropriada deve ser exibida no final da execução da procedure.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =======================================

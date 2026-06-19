@@ -1,0 +1,91 @@
+== ---------------------------------------
+Preciso de ajuda para criar uma procedure que permita excluir todas as respostas e notas de exercícios de um aluno em um curso, seguindo os critérios abaixo:
+
+Estrutura das Tabelas:
+
+Tabela cursos:
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela matriculas:
+`id_matricula` INT,
+`id_curso` INT,
+`id_aluno` INT,
+`data_matricula` DATE,
+`tipo_matricula` VARCHAR(20)
+
+Tabela alunos:
+`id_aluno` INT,
+`nome` VARCHAR(100),
+`email` VARCHAR(100)
+
+Tabela secoes:
+`id_secao` INT,
+`id_curso` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Tabela exercicios:
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Tabela respostas:
+`id_resposta` INT,
+`id_aluno` INT,
+`id_exercicio` INT,
+`resposta_aluno` TEXT
+
+Tabela notas:
+`id_nota` INT,
+`id_resposta` INT,
+`valor_nota` DECIMAL(3,2)
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_nome (campo da tabela Alunos)
+p_nome_curso (campo da tabela Cursos)
+
+Comportamento Esperado:
+
+1. Buscar o ID do Aluno:
+Identificar o id_aluno na tabela Alunos com base no parâmetro nome.
+Se o aluno não existir: Encerrar a procedure com a mensagem: "Aluno não cadastrado".
+
+2. Buscar o ID do Curso:
+Identificar o id_curso na tabela Cursos com base no parâmetro nome_curso.
+Se o curso não existir: Encerrar a procedure com a mensagem: "Curso não cadastrado".
+
+3. Verificar a Matrícula no Curso:
+Verificar na tabela Matrículas se o aluno (id_aluno) está matriculado no curso (id_curso).
+Se não houver matrícula: Encerrar a procedure com a mensagem: "Aluno não cadastrado neste curso".
+
+4. Verificar se Há Respostas Sem Notas:
+Verificar na tabela Respostas se existem respostas associadas ao id_aluno e exercícios do curso (id_curso) que não possuem registros na tabela Notas.
+Se houver respostas sem notas: Encerrar a procedure com a mensagem: "Respostas não podem ser excluídas porque não há notas".
+
+5. Exclusão de Notas:
+Caso todas as respostas possuam notas:
+Excluir todas as notas associadas às respostas do id_aluno e exercícios do curso (id_curso) na tabela Notas.
+Excluir todas as respostas do id_aluno e exercícios do curso (id_curso) na tabela Notas.
+Exibir a mensagem: "Todas as respostas e notas do curso foram excluídas com sucesso".
+
+Objetivo:
+
+Garantir que a exclusão de respostas e notas respeite a integridade referencial do modelo de dados da escola BitByte, evitando inconsistências ou conflitos nos registros.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =========================
+
+-- =========================
+Na procedure sugerida por você não vi o teste se existem respostas sem notas. Porque se houver respostas sem notas não podemos exclui-las. Veja este trecho do prompt original:
+
+4. Verificar se Há Respostas Sem Notas:
+Verificar na tabela Respostas se existem respostas associadas ao id_aluno e exercícios do curso (id_curso) que não possuem registros na tabela Notas.
+Se houver respostas sem notas: Encerrar a procedure com a mensagem: "Respostas não podem ser excluídas porque não há notas".
+-- ===========================================

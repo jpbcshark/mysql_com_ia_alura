@@ -1,0 +1,44 @@
+== ---------------------------------------
+Preciso de ajuda para criar uma procedure que permita alterar exercícios existentes no banco de dados, seguindo os critérios abaixo:
+
+Estrutura das Tabelas:
+
+Tabela exercicios
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Tabela respostas
+`id_resposta` INT,
+`id_aluno` INT,
+`id_exercicio` INT,
+`resposta_aluno` TEXT
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_pergunta (campo da tabela Exercícios)
+p_resposta_inicial (campo da tabela Exercícios)
+
+Comportamento Esperado:
+
+Buscar o ID do exercicio:
+
+Identificar o id_exercicio na tabela exercicios com base no parâmetro pergunta.
+Se o exercicio não existir: Encerrar a procedure exibindo a mensagem: "Exercício não cadastrado".
+
+Verificar se o Exercício Já foi respondido:
+
+Caso ache o valor do id_exercicio testar na tabela de respostas se alguma resposta já foi registrada para aquele exercício.
+Se houver sido registrada: Encerrar a procedure exibindo a mensagem: "Exercício já tem respostas não podendo ser alterado"
+
+Alterar o exercicio existente:
+
+Caso não haja uma resposta para este exercício alterar o valor da propriedade resposta_inicial
+
+Objetivo: Garantir que a alteração de exercícios respeite a integridade referencial do modelo de dados da escola BitByte, impedindo duplicidades e inconsistências nos registros.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =========================

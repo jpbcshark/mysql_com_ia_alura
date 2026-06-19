@@ -1,0 +1,21 @@
+Em um prompt anterior, você sugeriu o seguinte programa Python para chamar a procedure atualizar_curso_e_secao:
+
+[Incluir programa Python atualizar_curso_e_secao.py]
+
+Agora, gostaria que você adaptasse este programa Python para chamar a procedure incluir_ou_alterar_resposta. A chamada dessa procedure no MySQL é exemplificada abaixo:
+
+SET @p_mensagem = '';
+CALL incluir_ou_alterar_resposta ('Carlos Machado', 'O que é MySQL?', 'É um banco de dados relacional', @p_mensagem);
+SELECT @p_mensagem AS SAIDA;
+
+Os parâmetros de entrada para a procedure são:
+
+Nome do aluno: p_nome_aluno
+Pergunta do exercício: p_pergunta
+Resposta do aluno: p_resposta_aluno
+
+Requisitos:
+
+O programa deve solicitar os valores dos parâmetros diretamente no console (via input).
+Após executar a procedure, o programa deve exibir a mensagem retornada no console.
+Você pode fazer esta adaptação para mim?

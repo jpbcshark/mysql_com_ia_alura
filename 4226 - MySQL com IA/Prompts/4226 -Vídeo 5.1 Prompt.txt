@@ -1,0 +1,87 @@
+== ---------------------------------------
+Preciso de ajuda para criar uma procedure que permita incluir ou alterar respostas dos alunos para os exercícios, seguindo os critérios abaixo:
+
+Estrutura das Tabelas:
+
+Tabela cursos:
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela matriculas:
+`id_matricula` INT,
+`id_curso` INT,
+`id_aluno` INT,
+`data_matricula` DATE,
+`tipo_matricula` VARCHAR(20)
+
+Tabela alunos:
+`id_aluno` INT,
+`nome` VARCHAR(100),
+`email` VARCHAR(100)
+
+Tabela secoes:
+`id_secao` INT,
+`id_curso` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Tabela exercicios:
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Tabela respostas:
+`id_resposta` INT,
+`id_aluno` INT,
+`id_exercicio` INT,
+`resposta_aluno` TEXT
+
+Tabela notas:
+`id_nota` INT,
+`id_resposta` INT,
+`valor_nota` DECIMAL(3,2)
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_nome (campo da tabela Alunos)
+p_pergunta (campo da tabela Exercícios)
+p_resposta_aluno (campo da tabela Respostas)
+
+Comportamento Esperado:
+
+1. Buscar o ID do Aluno:
+Identificar o id_aluno na tabela Alunos com base no parâmetro nome.
+Se o aluno não existir: Encerrar a procedure com a mensagem: "Aluno não cadastrado".
+
+2. Buscar o ID do Exercício:
+Identificar o id_exercicio na tabela Exercícios com base no parâmetro pergunta.
+Se o exercício não existir: Encerrar a procedure com a mensagem: "Exercício não cadastrado".
+
+3. Verificar a Matrícula no Curso:
+Identificar o id_secao associado ao id_exercicio para obter o id_curso na tabela Seções.
+Verificar na tabela Matrículas se o aluno (id_aluno) está matriculado no curso (id_curso).
+Se não houver matrícula: Encerrar a procedure com a mensagem: "Aluno não cadastrado neste curso".
+
+4. Verificar Resposta Existente:
+Verificar na tabela Respostas se já existe um registro com os valores id_aluno e id_exercicio.
+Se existir: Obter o id_resposta correspondente e verificar na tabela Notas se há um registro associado.
+Se houver nota associada: Encerrar a procedure com a mensagem: "Este exercício não pode ser respondido porque já há notas associadas a ele".
+
+5. Incluir ou Alterar Resposta:
+Se já existir uma resposta para o id_aluno e id_exercicio e não houver notas associadas:
+Atualizar o campo resposta_aluno na tabela Respostas.
+Exibir a mensagem: "Resposta do aluno alterada com sucesso".
+Se não existir uma resposta: Inserir um novo registro na tabela Respostas com os valores de id_aluno, id_exercicio, e resposta_aluno.
+Exibir a mensagem: "Resposta do aluno incluída com sucesso".
+
+Objetivo:
+
+Garantir que a inclusão ou alteração de respostas dos exercícios respeite a integridade referencial do modelo de dados da escola BitByte, evitando inconsistências ou conflitos nos registros.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =========================

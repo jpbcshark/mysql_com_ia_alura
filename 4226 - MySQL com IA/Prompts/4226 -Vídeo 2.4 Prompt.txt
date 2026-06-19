@@ -1,0 +1,39 @@
+-- =================================
+Preciso de ajuda para criar uma procedure que realize a exclusão de uma seção com base nos seguintes critérios:
+
+Estrutura das Tabelas:
+
+Tabela Seções:
+
+`id_secao` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Tabela Exercícios:
+
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Parâmetro de Entrada:
+
+p_titulo (campo da tabela Seções)
+
+Comportamento Esperado:
+
+Buscar o id_secao na tabela Seções com base no valor do parâmetro titulo.
+Se não achar a seção pelo nome exibir a mensagem: Seção não existente.
+
+Se achar verificar na tabela Exercícios se existe algum exercício associado a esse id_secao:
+
+Se não existir: Excluir o registro da tabela Seções e retornar a mensagem: "Seção excluída".
+Se existir: Não excluir a seção e retornar a mensagem: "Seção não pode ser excluída porque já possui um exercício".
+
+Objetivo:
+
+A mensagem apropriada deve ser exibida no final da execução da procedure.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =======================================

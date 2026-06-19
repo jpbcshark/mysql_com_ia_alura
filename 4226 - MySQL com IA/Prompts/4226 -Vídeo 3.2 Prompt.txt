@@ -1,0 +1,83 @@
+-- =================================
+Preciso de ajuda para criar uma procedure que exclua matrículas com base nos seguintes critérios:
+
+Estrutura das Tabelas:
+
+Tabela cursos:
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela matriculas:
+`id_matricula` INT,
+`id_curso` INT,
+`id_aluno` INT,
+`data_matricula` DATE,
+`tipo_matricula` VARCHAR(20)
+
+Tabela alunos:
+`id_aluno` INT,
+`nome` VARCHAR(100),
+`email` VARCHAR(100)
+
+Tabela secoes:
+`id_secao` INT,
+`id_curso` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Tabela exercicios:
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Tabela respostas:
+`id_resposta` INT,
+`id_aluno` INT,
+`id_exercicio` INT,
+`resposta_aluno` TEXT
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_nome (campo da tabela Alunos)
+p_nome_curso (campo da tabela Cursos)
+p_data_matricula (campo da tabela Matrículas)
+
+Comportamento Esperado:
+
+Buscar o ID do Aluno:
+
+Identificar o id_aluno na tabela Alunos com base no parâmetro nome.
+Se o aluno não existir: Encerrar a procedure exibindo a mensagem: "Aluno não cadastrado".
+
+Buscar o ID do Curso:
+
+Identificar o id_curso na tabela Cursos com base no parâmetro nome_curso.
+Se o curso não existir: Encerrar a procedure exibindo a mensagem: "Curso não cadastrado".
+
+Verificar a Matrícula Existente:
+
+Com os valores de id_curso e id_aluno, verificar se há uma matrícula correspondente na tabela Matrículas com a mesma data_matricula.
+Se a matrícula não existir: Encerrar a procedure exibindo a mensagem: "Matrícula não existente".
+
+Verificar a Existência de Respostas:
+
+Verificar se existem registros na tabela Respostas associados ao id_aluno e a exercícios relacionados a seções do id_curso.
+Se existirem respostas: Encerrar a procedure exibindo a mensagem: "Matrícula não pode ser cancelada porque o aluno já respondeu exercícios".
+
+Excluir a Matrícula:
+
+Se não houver respostas associadas:
+Excluir o registro da matrícula na tabela Matrículas.
+Exibir a mensagem: "Matrícula cancelada com sucesso".
+
+Objetivo:
+
+Garantir que as exclusões de matrículas respeitem a integridade referencial do modelo de dados da escola BitByte, impedindo inconsistências nos registros.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =======================================

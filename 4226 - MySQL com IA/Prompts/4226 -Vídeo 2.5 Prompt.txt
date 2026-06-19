@@ -1,0 +1,66 @@
+-- =================================
+Preciso de ajuda para criar uma procedure que exclua um curso com base nos seguintes critérios:
+
+Estrutura das Tabelas:
+
+Tabela cursos:
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela secoes:
+`id_secao` INT,
+`id_curso` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Tabela exercicios:
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Tabela matriculas:
+`id_matricula` INT,
+`id_curso` INT,
+`id_aluno` INT,
+`data_matricula` DATE
+
+Requisitos:
+
+Parâmetro de Entrada:
+
+p_nome_curso (campo da tabela Cursos)
+
+Comportamento Esperado:
+
+Buscar o ID do Curso:
+
+Identificar o id_curso na tabela Cursos com base no parâmetro nome_curso.
+Se o curso não existir, encerrar a procedure exibindo a mensagem: "Curso não encontrado".
+
+Verificar as Seções do Curso:
+
+Buscar todos os id_secao associados ao id_curso.
+Para cada seção encontrada, verificar na tabela Exercícios se há registros associados.
+Se algum exercício for encontrado, encerrar a procedure com a mensagem: "Curso não pode ser excluído porque existem seções com exercícios".
+
+Verificar Matrículas do Curso:
+
+Se nenhuma seção associada possuir exercícios, verificar na tabela Matrículas se há registros vinculados ao id_curso.
+Se houver matrículas, encerrar a procedure com a mensagem: "Curso não pode ser excluído porque possui matrículas".
+
+Excluir o Curso e Suas Seções:
+
+Se não houver exercícios associados às seções e nem matrículas no curso:
+Excluir todas as seções vinculadas ao id_curso.
+Excluir o curso da tabela Cursos.
+Exibir a mensagem: "Curso excluído com sucesso".
+
+Objetivo:
+
+Garantir que as exclusões respeitem as dependências entre as tabelas, exibindo uma mensagem apropriada ao final da execução da procedure.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =======================================

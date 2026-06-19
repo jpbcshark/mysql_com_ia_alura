@@ -1,0 +1,61 @@
+=================================
+Preciso de ajuda para criar uma procedure que permita incluir ou alterar as notas dos alunos em exercícios, seguindo os critérios abaixo:
+
+Estrutura das Tabelas:
+
+Tabela alunos:
+`id_aluno` INT,
+`nome` VARCHAR(100),
+`email` VARCHAR(100)
+
+Tabela exercicios:
+`id_exercicio` INT,
+`id_secao` INT,
+`pergunta` TEXT,
+`resposta_inicial` TEXT
+
+Tabela respostas:
+`id_resposta` INT,
+`id_aluno` INT,
+`id_exercicio` INT,
+`resposta_aluno` TEXT
+
+Tabela notas:
+`id_nota` INT,
+`id_resposta` INT,
+`valor_nota` DECIMAL(3,2)
+
+Requisitos:
+
+Parâmetros de Entrada:
+
+p_nome (campo da tabela Alunos)
+p_pergunta (campo da tabela Exercícios)
+p_valor_nota (campo da tabela Notas)
+
+Comportamento Esperado:
+
+1. Buscar o ID do Aluno:
+Identificar o id_aluno na tabela Alunos com base no parâmetro nome.
+Se o aluno não existir: Encerrar a procedure exibindo a mensagem: "Aluno não cadastrado".
+
+2. Buscar o ID do Exercício:
+Identificar o id_exercicio na tabela Exercícios com base no parâmetro pergunta.
+Se o exercício não existir: Encerrar a procedure exibindo a mensagem: "Exercício não cadastrado".
+
+3. Verificar se Há Resposta do Aluno:
+Verificar na tabela Respostas se existe um registro com os valores id_aluno e id_exercicio.
+Se não houver resposta: Encerrar a procedure exibindo a mensagem: "Aluno não possui respostas para esta pergunta".
+
+4. Verificar e Atualizar/Incluir Nota:
+Se existir uma resposta, obter o id_resposta correspondente.
+Verificar na tabela Notas se já existe um registro associado ao id_resposta:
+Se já existir uma nota: Atualizar o campo valor_nota na tabela Notas com o novo valor. Exibir a mensagem: "Nota alterada com sucesso".
+Se não existir uma nota: Inserir um novo registro na tabela Notas com os valores de id_resposta e valor_nota. Exibir a mensagem: "Nota incluída com sucesso".
+
+Objetivo:
+
+Garantir que a inclusão ou alteração de notas respeite a integridade referencial do modelo de dados da escola BitByte, evitando inconsistências e mantendo a consistência nos registros.
+
+Você pode criar essa procedure para atender a esses requisitos?
+-- =========================

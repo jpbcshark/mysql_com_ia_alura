@@ -1,0 +1,50 @@
+-- =======================
+Preciso criar uma procedure para atualizar cursos e suas respectivas seções em um banco de dados MySQL.
+
+Aqui estão as duas tabelas envolvidas:
+
+Tabela Cursos:
+
+`id_curso` INT,
+`nome_curso` VARCHAR(100),
+`tipo_curso` VARCHAR(100)
+
+Tabela Seções:
+
+`id_secao` INT,
+`titulo` VARCHAR(100),
+`descricao` TEXT,
+`numero_secao` INT
+
+Requisitos:
+
+Dados fornecidos à procedure:
+
+nome_curso (Curso)
+tipo_curso (Curso)
+titulo (Seção)
+descricao (Seção)
+numero_secao (Seção)
+
+Comportamento esperado:
+
+Primeiro, verificar a tabela Cursos:
+Se o curso já existir (identificado pelo nome_curso), atualizar apenas o campo tipo_curso.
+Se o curso não existir, criar um novo registro com os campos nome_curso e tipo_curso.
+Depois, capturar o id_curso recém-criado ou atualizado.
+
+Em seguida, verificar a tabela Seções:
+Se já existir uma seção com o mesmo titulo e id_curso, atualizar os campos titulo, descricao e numero_secao.
+Se não existir, criar uma nova seção com os campos id_curso, titulo, descricao e numero_secao.
+
+Mensagens de retorno:
+
+"Incluído um curso e incluído uma seção" - quando um novo curso e uma nova seção forem criados.
+"Alterado um curso e incluído uma seção" - quando o curso já existente for atualizado e uma nova seção for adicionada.
+"Alterado um curso e alterado uma seção" - quando tanto o curso quanto a seção forem atualizados.
+
+Objetivo:
+
+A mensagem apropriada deve ser exibida no final da execução da procedure.
+Você pode criar essa procedure para atender a esses requisitos?
+-- =======================================

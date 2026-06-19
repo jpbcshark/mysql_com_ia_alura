@@ -1,0 +1,16 @@
+-- =================================
+Como posso ajustar a procedure sugerida no prompt anterior para incluir mensagens de retorno que informem o status da operação?
+
+As mensagens devem indicar o seguinte:
+
+"Aluno incluído com sucesso" - quando um novo aluno for adicionado à tabela.
+"Aluno atualizado com sucesso" - quando o email de um aluno existente for alterado.
+"Erro na manipulação da tabela" - caso ocorra algum problema durante a execução da procedure.
+
+Você pode adaptar a procedure para incluir essas mensagens e me orientar sobre como capturar o retorno de cada status?
+-- =============================================
+
+
+
+
+ 

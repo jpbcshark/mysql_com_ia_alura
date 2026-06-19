@@ -1,0 +1,19 @@
+-- ===============================
+No prompt anterior, você sugeriu a criação da procedure inserir_ou_atualizar_aluno, que permite incluir ou atualizar um aluno na tabela. Esta procedure é chamada da seguinte forma:
+
+CALL inserir_ou_atualizar_aluno(@nomeAluno, @email, @mensagem);
+
+A variável @mensagem retorna um texto que informa o resultado da execução da procedure, indicando se o aluno foi incluído ou atualizado.
+
+Agora, meu objetivo é criar um programa em Python que:
+
+Se conecte ao banco de dados MySQL.
+
+Solicite, via linha de comando, os dados referentes ao nome do aluno (@nomeAluno) e ao email (@email).
+
+Chame a procedure inserir_ou_atualizar_aluno.
+
+Exiba na linha de comando a resposta contida em @mensagem.
+
+Você pode me ajudar a implementar esse programa em Python para realizar essa interação?
+-- =================================

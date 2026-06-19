@@ -1,0 +1,25 @@
+-- ===========================================================
+Estou implementando processos para a atualização de dados da escola BitByte e preciso de uma procedure para gerenciar a inclusão de novos alunos na tabela alunos.
+
+A tabela tem a seguinte estrutura:
+
+`id_aluno` INT,
+`nome` VARCHAR(100),
+`email` VARCHAR(100)
+
+O objetivo da procedure é receber como parâmetros o nome e o email do aluno e realizar o seguinte:
+
+Se o aluno já existir (ou seja, se já houver um registro com o mesmo nome na tabela):
+
+Atualizar o campo email no registro existente com o novo valor informado.
+
+Se o aluno não existir:
+
+Inserir um novo registro na tabela com os valores de nome e email.
+
+Importante:
+
+O campo id_aluno é auto-incrementado, então não preciso me preocupar com sua inclusão na operação.
+
+Você pode me ajudar a construir essa solução?
+-- =============================================================

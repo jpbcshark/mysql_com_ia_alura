@@ -1,0 +1,32 @@
+-- ==================
+Em um prompt anterior, você sugeriu o seguinte programa Python para chamar a procedure inserir_ou_atualizar_aluno:
+
+[CÓDIGO PYTHON]
+
+Agora, gostaria que você adaptasse este programa Python para chamar a procedure atualizar_curso_e_secao. A chamada dessa procedure no MySQL é exemplificada abaixo:
+
+SET @mensagem = '';
+CALL atualizar_curso_e_secao (
+    'Estatísticas para Machine Learning',
+    'IA',
+    'Fundamentos do R',
+    'Iniciando com os primeiros programas em R',
+    222,
+    @mensagem
+);
+SELECT @mensagem;
+
+Os parâmetros de entrada para a procedure são:
+
+Nome do curso (nome_curso)
+Tipo do curso (tipo_curso)
+Título da seção (titulo)
+Descrição da seção (descricao)
+Número da seção (numero_secao)
+
+Requisitos:
+
+O programa deve solicitar os valores dos parâmetros diretamente no console (via input).
+Após executar a procedure, o programa deve exibir a mensagem retornada no console.
+Você pode fazer esta adaptação para mim?
+-- ===========================

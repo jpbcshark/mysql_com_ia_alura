@@ -1,0 +1,21 @@
+Em um prompt anterior, você sugeriu o seguinte programa Python para chamar a procedure atualizar_curso_e_secao:
+
+[Incluir programa Python atualizar_curso_e_secao.py]
+
+Agora, gostaria que você adaptasse este programa Python para chamar a procedure excluir_matricula. A chamada dessa procedure no MySQL é exemplificada abaixo:
+
+SET @p_mensagem = '';
+CALL excluir_matricula ('Laura Morais', 'Programação em Python', '2023-08-01', @p_mensagem);
+SELECT @p_mensagem AS SAIDA;
+
+Os parâmetros de entrada para a procedure são:
+
+Nome do aluno: p_nome_aluno
+Nome do curso: p_nome_curso
+Data da matrícula: p_data_matricula
+
+Requisitos:
+
+O programa deve solicitar os valores dos parâmetros diretamente no console (via input).
+Após executar a procedure, o programa deve exibir a mensagem retornada no console.
+Você pode fazer esta adaptação para mim?
