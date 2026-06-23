@@ -1,0 +1,15 @@
+{
+    "nome": "Ricardo Almeida",
+    "matricula": [
+        {
+            "curso": "Desenvolvimento Web com HTML e CSS",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Inteligência Artificial com GEMINI",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        }
+    ]
+}

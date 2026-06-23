@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso nome="Inteligência Artificial com GEMINI">
+    <secao numero="1" nome="Fundamentos de IA">
+        <exercicio>
+            <pergunta>Quais são os tipos de IA?</pergunta>
+            <resposta_inicial>IA fraca, IA forte, e superinteligência</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>O que é Inteligência Artificial?</pergunta>
+            <resposta_inicial>Simulação da inteligência humana em máquinas</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="2" nome="Aprendizado Supervisionado">
+        <exercicio>
+            <pergunta>O que é aprendizado supervisionado?</pergunta>
+            <resposta_inicial>Método de treino com dados rotulados</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Dê um exemplo de aprendizado supervisionado.</pergunta>
+            <resposta_inicial>Classificação de imagens com rótulos</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="3" nome="Automação com GEMINI">
+        <exercicio>
+            <pergunta>Como a IA pode ajudar na automação?</pergunta>
+            <resposta_inicial>Automatizando tarefas repetitivas</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Quais as vantagens de usar IA na automação?</pergunta>
+            <resposta_inicial>Aumentar a eficiência e reduzir erros humanos</resposta_inicial>
+        </exercicio>
+    </secao>
+</curso>

@@ -1,0 +1,20 @@
+{
+    "nome": "Fernanda Lima",
+    "matricula": [
+        {
+            "curso": "Desenvolvimento Web com HTML e CSS",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Introdução à Programação",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        },
+        {
+            "curso": "Machine Learning Aplicado",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        }
+    ]
+}

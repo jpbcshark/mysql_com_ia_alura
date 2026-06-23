@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso nome="Banco de Dados com MySQL">
+    <secao numero="1" nome="Introdução ao MySQL">
+        <exercicio>
+            <pergunta>O que é MySQL?</pergunta>
+            <resposta_inicial>Sistema de gerenciamento de banco de dados relacional</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Para que serve o MySQL?</pergunta>
+            <resposta_inicial>Armazenar, organizar e acessar dados de forma estruturada</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="2" nome="Modelagem de Dados">
+        <exercicio>
+            <pergunta>Qual é o objetivo da modelagem de dados?</pergunta>
+            <resposta_inicial>Facilitar a organização e recuperação de dados</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>O que é modelagem de dados?</pergunta>
+            <resposta_inicial>Processo de definir a estrutura de dados para armazenar informações</resposta_inicial>
+        </exercicio>
+    </secao>
+</curso>

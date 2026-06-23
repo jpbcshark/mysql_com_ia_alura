@@ -1,0 +1,32 @@
+-- ================================
+Temos a tabela temporária `temporaria_fichas_alunos_desnormalizada` com os campos `nome_aluno`, `pergunta`, `resposta` e `nota`. Gostaria de criar uma consulta que adicione mais duas colunas: `id_aluno` e `id_exercicio`.
+
+As regras para obter esses novos campos são:
+- `id_aluno`: buscar na tabela `alunos` relacionando o campo `nome` com `nome_aluno` da tabela `temporaria_fichas_alunos_desnormalizada`.
+- `id_exercicio`: buscar na tabela `exercicios` associando pelo campo `pergunta` presente em ambas as tabelas.
+
+Poderia criar esta consulta SQL para mim, aplicando essas junções para obter os IDs?
+-- ==================================
+
+-- ============================
+Estou executando a seguinte consulta SQL:
+
+[CONSULTA]
+
+Verifiquei visualmente que os valores nas colunas `nome_aluno` e `pergunta` são iguais nas tabelas `temporaria_fichas_alunos_desnormalizada`, `alunos` e `exercicios`. No entanto, ao executar o JOIN, nenhum dado é retornado. 
+
+Por que isso está acontecendo, considerando que os valores parecem coincidir entre as tabelas? O que pode estar causando esse problema no JOIN?
+-- =====================================
+
+--=============================
+Removi os espaços em branco, mas ainda não consigo ver o identificador do aluno corretamente. Parece que há caracteres invisíveis que não consigo visualizar ao executar a consulta. O arquivo de origem de onde li essas informações possui quebras de linha. Será que esses caracteres de quebra de linha estão presentes no campo? 
+
+Como posso verificar se esses caracteres (como quebras de linha ou outros caracteres invisíveis) estão presentes nos campos? Gostaria de saber como aplicar um SELECT em MySQL para identificar esses caracteres escondidos, caso existam.
+-- ===================================
+
+-- ==================
+Ao consultar a tabela temporaria_fichas_alunos_desnormalizada, observei que o campo resposta possui a palavra "Nota" no final. Gostaria de ajustar a consulta que estamos desenvolvendo neste prompt para que ela remova automaticamente a palavra "Nota" no final do campo resposta.
+
+Poderia fornecer a instrução SQL adequada para realizar essa remoção, garantindo que o restante do texto no campo resposta permaneça intacto?
+-- ====================================
+

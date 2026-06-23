@@ -1,0 +1,15 @@
+{
+    "nome": "Eduardo Costa",
+    "matricula": [
+        {
+            "curso": "Introdução à Programação",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Programação em Python",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        }
+    ]
+}

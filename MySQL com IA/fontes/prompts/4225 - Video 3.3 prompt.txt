@@ -1,0 +1,12 @@
+-- =====================================
+Estou executando um programa Python que utiliza estes imports:
+
+import json
+import os
+import mysql.connector
+
+Como deve ser o comando no terminal para instalar estas extensões?
+
+-- ============================================
+
+

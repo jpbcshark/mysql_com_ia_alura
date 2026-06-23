@@ -1,0 +1,36 @@
+
+-- ================================
+Quero verificar a integridade dos dados na tabela matriculas. Para isso, preciso identificar se existem alunos e cursos que não estão associados a nenhuma matrícula:
+
+Na tabela alunos, com o campo id_aluno, quero saber se existe algum aluno que não está matriculado em nenhum curso registrado na tabela matriculas.
+Na tabela cursos, com o campo id_curso, quero verificar se existe algum curso que não possui alunos matriculados na tabela matriculas.
+Poderia me ajudar a criar uma consulta SQL que faça essa verificação e identifique os registros ausentes para cada caso?
+-- =================================================================
+
+-- ================================
+Preciso verificar a existência de registros duplicados na tabela matriculas, especificamente matrículas onde o mesmo aluno está associado ao mesmo curso mais de uma vez. Gostaria de uma consulta SQL que identifique esses casos, retornando os id_aluno e id_curso para os quais existem múltiplas matrículas. Pode me ajudar com isso?
+-- =================================================================
+
+-- ==============================
+Preciso verificar se existem registros na tabela cursos que não possuem correspondência na tabela secoes. Ambas as tabelas possuem o campo id_curso que as relaciona. Gostaria de uma consulta SQL que identifique quais id_curso na tabela cursos não têm seções associadas na tabela secoes. Pode me ajudar a construir essa consulta?
+-- ====================================
+
+-- ==========================
+Preciso verificar se existem registros na tabela secoes que não possuem exercícios associados na tabela exercicios. Ambas as tabelas possuem o campo id_secao que as relaciona. Gostaria de uma consulta SQL para identificar quais id_secao na tabela secoes não têm exercícios correspondentes na tabela exercicios. Pode me ajudar a criar essa consulta?
+-- ====================
+
+-- ==========================
+Quero verificar se as respostas dos alunos estão associadas apenas aos cursos nos quais eles estão matriculados. Para isso, precisamos realizar duas consultas:
+
+Na primeira consulta, identifique todos os cursos em que cada aluno está matriculado, utilizando a tabela matriculas e os campos id_aluno e id_curso.
+
+Na segunda consulta, obtenha os cursos relacionados às respostas dos alunos, fazendo as seguintes conexões:
+
+Na tabela respostas, utilize os campos id_aluno e id_exercicio.
+Na tabela exercicios, faça o vínculo usando id_exercicio e id_secao.
+Na tabela secoes, utilize id_secao e id_curso para identificar o curso correspondente.
+
+Todos os id_curso que aparecem na segunda consulta devem existir na primeira consulta para garantir que os alunos só responderam exercícios em cursos nos quais estão matriculados. Pode me ajudar a estruturar essa verificação?
+-- ====================
+
+

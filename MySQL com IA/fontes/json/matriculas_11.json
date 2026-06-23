@@ -1,0 +1,10 @@
+{
+    "nome": "Renato Cardoso",
+    "matricula": [
+        {
+            "curso": "Programação em Python",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+-- ===================================================
+
+Gostaria de criar um processo unificado para carga de dados de cursos e seções, utilizando as procedures abaixo. O objetivo é:
+
+Criar a tabela temporária (temp_cursos) com os campos necessários para os cursos e seções.
+Carregar dados na tabela temporária com as informações vindas de um arquivo CSV.
+
+Abaixo listo o código da procedure de carga de cursos
+
+[copiar para aqui o código da procedure]
+
+em seguida a procedure de carga das seções.
+
+[copiar para aqui o código da procedure]
+
+Criar uma procedure chamada processar_cursos_secoes que execute a carga de cursos e, em seguida, a carga de seções, conforme as duas procedures que fornecei acima.
+
+O processo deve ser configurado de modo que:
+
+Primeiro, o cursor percorra os cursos, verificando se o curso já existe na tabela Cursos. Caso já exista, o tipo de curso deve ser atualizado. Se não existir, um novo curso deve ser inserido.
+
+Em seguida, o cursor deve percorrer as seções, verificando se uma seção com o mesmo título já existe na tabela Secoes. Se existir, deve ser feita uma atualização; caso contrário, uma nova seção deve ser inserida.
+
+Ao final, a tabela temporária temp_cursos deve ser descartada.
+
+Gostaria de saber como estruturar a procedure unificada, incluindo a criação da tabela temporária, carregamento dos dados e execução das operações de cursos e seções de maneira eficiente.
+
+-- ==============================================

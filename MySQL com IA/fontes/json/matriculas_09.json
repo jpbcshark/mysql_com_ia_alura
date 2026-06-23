@@ -1,0 +1,20 @@
+{
+    "nome": "Mariana Oliveira",
+    "matricula": [
+        {
+            "curso": "Introdução à Programação",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        },
+        {
+            "curso": "Machine Learning Aplicado",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        },
+        {
+            "curso": "Programação em Python",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        }
+    ]
+}

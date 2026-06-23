@@ -1,0 +1,8 @@
+-- =====================================
+Pode detalhar melhor este passo na configuração do VS code?
+
+No VS Code, procure por "Python" na extensão e instale a extensão oficial da Microsoft.
+
+-- ============================================
+
+

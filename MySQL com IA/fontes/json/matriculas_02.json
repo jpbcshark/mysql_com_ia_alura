@@ -1,0 +1,10 @@
+{
+    "nome": "Beatriz Lima",
+    "matricula": [
+        {
+            "curso": "Inteligência Artificial com GEMINI",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        }
+    ]
+}

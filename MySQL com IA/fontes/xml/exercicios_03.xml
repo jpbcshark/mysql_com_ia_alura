@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso nome="Introdução à Programação">
+    <secao numero="1" nome="Fundamentos de Lógica">
+        <exercicio>
+            <pergunta>O que é lógica computacional?</pergunta>
+            <resposta_inicial>Conjunto de regras para resolver problemas</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Explique a importância da lógica em programação.</pergunta>
+            <resposta_inicial>A lógica é essencial para estruturar o raciocínio no desenvolvimento de software</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="2" nome="Algoritmos Básicos">
+        <exercicio>
+            <pergunta>O que é um algoritmo?</pergunta>
+            <resposta_inicial>Sequência de passos para resolver um problema</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Qual a função de um algoritmo?</pergunta>
+            <resposta_inicial>Facilitar a resolução de problemas de forma organizada</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="3" nome="Estruturas de Controle">
+        <exercicio>
+            <pergunta>O que é uma estrutura de controle?</pergunta>
+            <resposta_inicial>Mecanismo que controla o fluxo de execução do programa</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Para que serve uma estrutura condicional?</pergunta>
+            <resposta_inicial>Permitir a execução de comandos baseados em condições</resposta_inicial>
+        </exercicio>
+    </secao>
+</curso>

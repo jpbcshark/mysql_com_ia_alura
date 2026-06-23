@@ -1,0 +1,5 @@
+nome;nome_curso;questao_exercicio;resposta_aluno;nota_exercicio
+Ana Maria Souza;Banco de Dados com MySQL;O que é modelagem de dados?;Definir estrutura para armazenamento de informações .;9.9
+Ana Maria Souza;Banco de Dados com MySQL;O que é MySQL?;Sistema de gerenciamento de banco de dados relacional .;9.5
+Ana Maria Souza;Banco de Dados com MySQL;Para que serve o MySQL?;Serve para armazenar e organizar dados .;6.5
+Ana Maria Souza;Banco de Dados com MySQL;Qual é o objetivo da modelagem de dados?;Facilita acesso aos dados .;8.0

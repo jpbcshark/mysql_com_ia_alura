@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso nome="Programação em Python">
+        <secao numero="1" nome="Sintaxe Python">
+            <exercicio>
+                <pergunta>Como definir uma variável em Python?</pergunta>
+                <resposta_inicial>Usando nome = valor</resposta_inicial>
+            </exercicio>
+            <exercicio>
+                <pergunta>Para que serve uma variável?</pergunta>
+                <resposta_inicial>Armazenar dados temporários durante a execução do programa</resposta_inicial>
+            </exercicio>
+        </secao>
+        <secao numero="2" nome="Estruturas de Dados">
+            <exercicio>
+                <pergunta>O que é uma lista em Python?</pergunta>
+                <resposta_inicial>Estrutura que armazena múltiplos valores em uma única variável</resposta_inicial>
+            </exercicio>
+            <exercicio>
+                <pergunta>Como acessar o primeiro item de uma lista?</pergunta>
+                <resposta_inicial>Usando o índice 0</resposta_inicial>
+            </exercicio>
+        </secao>
+        <secao numero="3" nome="Funções em Python">
+            <exercicio>
+                <pergunta>O que é uma função em Python?</pergunta>
+                <resposta_inicial>Bloco de código reutilizável</resposta_inicial>
+            </exercicio>
+            <exercicio>
+                <pergunta>Como definir uma função em Python?</pergunta>
+                <resposta_inicial>Usando a palavra-chave def</resposta_inicial>
+            </exercicio>
+        </secao>
+    </curso>

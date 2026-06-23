@@ -1,0 +1,24 @@
+
+-- ====================================================
+Eu tenho um arquivo `.TXT` com conteúdo não estruturado que preciso importar para o MySQL. Cada linha do arquivo representa uma entrada separada e gostaria de armazenar cada linha em uma tabela temporária no MySQL. A tabela temporária terá apenas uma coluna, sem cabeçalho, pois o conteúdo não possui estrutura formal ou nomes de coluna.
+
+Poderia me fornecer o código SQL necessário para:
+1. Criar uma tabela temporária com apenas uma coluna que possa armazenar cada linha do arquivo como uma nova entrada.
+2. Instruções sobre como realizar a leitura do arquivo `.TXT` e inserir cada linha na coluna da tabela temporária no MySQL, respeitando o formato de uma linha por entrada.
+
+Detalhes adicionais:
+- O arquivo `.TXT` não contém estrutura de dados formal, apenas texto corrido.
+- Cada linha do arquivo deve ser importada como um registro individual na tabela.
+-- ======================================================
+
+-- ====================================================
+Na tabela temporaria_fichas_alunos temos linhas vazias.
+Quero elimina-las para que a leitura do conteúdo seja fluida sem ter que tratar as linhas em branco.
+-- =======================================================
+
+-- ====================================================
+Como eu consigo saber quantos caracteres possui a coluna linha da tabela temporaria_fichas_alunos?
+-- =========================================================
+
+
+

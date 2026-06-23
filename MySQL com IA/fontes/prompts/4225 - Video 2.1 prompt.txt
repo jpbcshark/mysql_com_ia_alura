@@ -1,0 +1,25 @@
+
+-- ===========================================
+Olá, Gemini. Tenho um arquivo CSV de cursos com 5 colunas separadas por TAB. O arquivo contém os seguintes campos: `Cursos`, `Categorias`, `Nome`, `Descrição` e `Número`. Quero realizar um processo semelhante ao do prompt anterior, mas com algumas diferenças.
+
+1. Criação da Tabela Temporária:
+   - Primeiro, crie uma tabela temporária para armazenar os dados do CSV. A tabela deve ter apenas os 5 campos contidos no arquivo CSV: `Cursos`, `Categorias`, `Nome`, `Descricao` e `Numero`. 
+   - A primeira linha do arquivo CSV representa o nome das colunas, portanto, ela deve ser ignorada durante a leitura.
+   
+2. Carregamento de Dados:
+   - Em seguida, use o comando `LOAD DATA INFILE` para ler os dados do arquivo CSV e inserir na tabela temporária.
+
+3. Criação da Stored Procedure:
+   - Depois, crie uma stored procedure que percorra os dados dessa tabela temporária.
+   - O processo deve selecionar apenas os dois primeiros campos, `Cursos` e `Categorias`, e deve considerar apenas os dados distintos, usando o `DISTINCT`.
+   - Para cada linha dessa seleção, use o primeiro campo (`Cursos`) para verificar se o curso já existe na tabela `Cursos` com base no campo `nome_curso`.
+     - Se o curso já existir, substitua os valores de `nome_curso` e `tipo_curso` pelos campos `Cursos` e `Categorias` da tabela temporária.
+     - Se o curso não existir, insira um novo registro na tabela `Cursos` com os dados do arquivo CSV.
+
+4. Limpeza:
+   - Ao final, exclua a tabela temporária.
+
+Por favor, forneça o código completo para a stored procedure, incluindo as instruções para criar a tabela temporária e realizar o `LOAD DATA INFILE`, com todos os passos separados corretamente.
+-- ====================================================
+
+

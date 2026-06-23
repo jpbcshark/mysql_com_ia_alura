@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso nome="Desenvolvimento Web com HTML e CSS">
+    <secao numero="1" nome="Estrutura HTML">
+        <exercicio>
+            <pergunta>Qual é a função da tag &lt;html&gt;?</pergunta>
+            <resposta_inicial>Definir o início e o fim de um documento HTML</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Para que serve a tag &lt;body&gt;?</pergunta>
+            <resposta_inicial>Contém o conteúdo visível de uma página web</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="2" nome="Estilos com CSS">
+        <exercicio>
+            <pergunta>O que é CSS?</pergunta>
+            <resposta_inicial>Cascading Style Sheets, uma linguagem de estilo para HTML</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Como aplicar uma cor de fundo em CSS?</pergunta>
+            <resposta_inicial>Usando a propriedade background-color</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="3" nome="Layouts Responsivos">
+        <exercicio>
+            <pergunta>Como ajustar o layout para telas menores?</pergunta>
+            <resposta_inicial>Usando media queries no CSS</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>O que é design responsivo?</pergunta>
+            <resposta_inicial>Técnica que adapta o layout de acordo com o dispositivo</resposta_inicial>
+        </exercicio>
+    </secao>
+</curso>

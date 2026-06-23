@@ -1,0 +1,10 @@
+-- ===========================
+Crie uma tabela temporária que receba os dados importados pelo comando LOAD DATA INFILE conforme o prompt anterior. Em seguida, crie uma stored procedure que percorra cada linha da tabela temporária e verifique, usando o campo nome, se o aluno já existe na tabela Alunos.
+
+Se o aluno existir, a procedure deve atualizar os campos da tabela temporária.
+Se o aluno não existir, a procedure deve inserir um novo registro na tabela Alunos.
+Ao final da execução da procedure, a tabela temporária deve ser excluída.
+
+Por favor, forneça o código da procedure e como realizar essa tarefa de forma eficiente.
+-- =======================
+

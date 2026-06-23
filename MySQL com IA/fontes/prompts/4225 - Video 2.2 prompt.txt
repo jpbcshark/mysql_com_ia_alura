@@ -1,0 +1,47 @@
+-- ====================================================
+Olá, Gemini. Vamos continuar o processo de carga de dados para a tabela `Secoes`, que será alimentada a partir da tabela temporária `temp_cursos`, utilizada no prompt anterior.
+
+1. Objetivo:
+   - Adicionar um cursor à procedure anterior para percorrer a tabela temporária `temp_cursos`, lendo os campos `Cursos`, `Nome`, `Descricao` e `Numero` da tabela.
+
+2. Mapeamento dos Campos:
+   - O campo `Nome` da tabela temporária será gravado no campo `titulo` da tabela `Secoes`.
+   - O campo `Descricao` da tabela temporária será gravado no campo `descricao` da tabela `Secoes`.
+   - O campo `Numero` da tabela temporária será gravado no campo `numero_secao` da tabela `Secoes`.
+   - O campo `id_curso` na tabela `Secoes` será obtido por meio de uma busca, utilizando o campo `Cursos` da tabela temporária e fazendo a correspondência com o campo `nome_curso` da tabela `Cursos`, para recuperar o `id_curso`.
+
+3. Processo:
+   - Inserção de Novas Seções:
+     - Inserir uma nova seção se o campo `Nome` (vindo da tabela temporária) não existir no campo `titulo` da tabela `Secoes`.
+   - Atualização de Seções Existentes:
+     - Realizar um `UPDATE` nos dados existentes, caso o campo `Nome` (vindo da tabela temporária) já exista no campo `titulo` da tabela `Secoes`.
+
+4. Limpeza:
+   - Após o processo, a tabela temporária `temp_cursos` será descartada.
+
+Por favor, forneça o código da procedure com a implementação do cursor e as instruções detalhadas para realizar essas tarefas.
+-- ======================================================
+
+-- ==================================================
+Para decidir se inclimos uma nova seção ou substituimos uma existente você sugeriu este teste condicional:
+
+ IF FOUND THEN
+
+Porém estou tendo este erro:
+
+Error Code: 1054. Unknown column 'FOUND' in 'field list'
+
+O cero não seria eu testar se v_nome existe na tabela de seções? (testar no campo titulo?)
+
+desta maneira:
+
+ IF EXISTS (SELECT 1 FROM Secoes WHERE titulo= v_nome THEN
+
+-- ====================================
+
+
+
+
+
+
+

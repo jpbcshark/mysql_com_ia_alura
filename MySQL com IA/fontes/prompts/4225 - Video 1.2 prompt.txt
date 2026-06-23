@@ -1,0 +1,7 @@
+-- =============================
+Olá, Gemini. Vou começar uma série de consultas sobre como gravar dados em um banco de dados MySQL. Abaixo está o script de criação das tabelas para este banco.
+
+[incluir o script]
+
+Por favor, armazene esse esquema em sua memória para que possamos referenciar as tabelas e os campos enquanto discutimos as diferentes formas de gravação de dados neste banco de dados.
+-- ===========================

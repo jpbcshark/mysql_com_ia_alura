@@ -1,0 +1,20 @@
+{
+    "nome": "Thiago Andrade",
+    "matricula": [
+        {
+            "curso": "Banco de Dados com MySQL",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Inteligência Artificial com GEMINI",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        },
+        {
+            "curso": "Introdução à Programação",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        }
+    ]
+}

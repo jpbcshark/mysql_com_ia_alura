@@ -1,0 +1,52 @@
+
+-- ====================================================
+Tenho uma coleção de arquivos XML contendo informações sobre os exercícios que serão resolvidos pelos alunos. Cada arquivo segue a seguinte estrutura:
+
+<curso nome="Desenvolvimento Web com HTML e CSS">
+    <secao numero="1" nome="Estrutura HTML">
+        <exercicio>
+            <pergunta>Qual é a função da tag &lt;html&gt;?</pergunta>
+            <resposta_inicial>Definir o início e o fim de um documento HTML</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Para que serve a tag &lt;body&gt;?</pergunta>
+            <resposta_inicial>Contém o conteúdo visível de uma página web</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="2" nome="Estilos com CSS">
+        <exercicio>
+            <pergunta>O que é CSS?</pergunta>
+            <resposta_inicial>Cascading Style Sheets, uma linguagem de estilo para HTML</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Como aplicar uma cor de fundo em CSS?</pergunta>
+            <resposta_inicial>Usando a propriedade background-color</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="3" nome="Layouts Responsivos">
+        <exercicio>
+            <pergunta>Como ajustar o layout para telas menores?</pergunta>
+            <resposta_inicial>Usando media queries no CSS</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>O que é design responsivo?</pergunta>
+            <resposta_inicial>Técnica que adapta o layout de acordo com o dispositivo</resposta_inicial>
+        </exercicio>
+    </secao>
+</curso>
+
+Quero carregar esses dados para a tabela de exercicios no MySQL, aplicando a seguinte lógica:
+
+Leitura dos Dados XML: Cada arquivo XML representa um grupo de exercícios associados as seções dos cursos. Os arquivos estão salvos em um diretório. Cada grupo em um arquivo diferente.
+
+Obtenção dos IDs:
+
+Usar a propriedade "nome" da TAG "secao" para buscar o id_secao correspondente na tabela secoes através do campo titulo.
+
+Extração e Manipulação de Dados:
+
+Extrair da tag exercicio a propriedade "pergunta" e "resposta_inicial" e gravar na tabela de exercicios nos campos pergunta e resposta_inicial, respectivamente.
+Caso o valor da "pergunta" para o id_seccao obtido já existam na tabela exercícios fazer um UPDATE do campo resposta.
+Caso contrário, realizar um INSERT de um novo registro com os valores de id_seccao, pergunta e resposta_inicial.
+Objetivo: Solicito um processo para realizar estas operações no MySQL, incluindo consultas necessárias para verificar a existência dos registros e comandos condicionais de UPDATE ou INSERT de acordo com as condições especificadas.
+-- ======================================================

@@ -1,0 +1,19 @@
+
+-- ===================
+Tenho uma tabela chamada `temporaria_fichas_alunos` que contém um único campo chamado `linha`, onde cada linha representa uma entrada de dados em formato de texto. Quero criar uma nova tabela temporária chamada `temporaria_fichas_alunos_desnormalizada`, que terá os seguintes campos: `nome_aluno`, `pergunta`, `resposta`, e `nota`. Todos os campos nesta nova tabela serão do tipo `texto`.
+
+A lógica de processamento que preciso implementar é a seguinte:
+
+1. Percorrer cada linha da tabela `temporaria_fichas_alunos`.
+2. Quando encontrar uma linha com o formato: `"Exercícios para o aluno: Ana Maria Souza"`, extrair o nome do aluno e armazená-lo em uma variável (o nome do aluno é o texto após os dois pontos).
+3. Quando encontrar uma linha com o formato: `"1: O que é lógica computacional? : Conjunto de regras para resolver problemas. Nota: 9.90"`, fazer o seguinte:
+   - Extrair a `pergunta` (texto entre o número seguido de dois pontos e antes do segundo dois pontos).
+   - Extrair a `resposta` (texto entre o segundo dois pontos e a palavra "Nota").
+   - Extrair o valor da `nota` (número após "Nota:").
+4. Após obter o nome do aluno, a pergunta, a resposta e o valor da nota, gravar esses valores como um novo registro na tabela `temporaria_fichas_alunos_desnormalizada`.
+5. Ignorar qualquer linha que não siga os formatos mencionados acima.
+6. Continuar este processo até o final da tabela `temporaria_fichas_alunos`.
+
+Poderia me ajudar a criar uma stored procedure no MySQL que implemente essa lógica para desnormalizar os dados conforme descrito? 
+-- =================================================================
+

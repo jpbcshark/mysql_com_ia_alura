@@ -1,0 +1,41 @@
+-- ================================================
+Tenho um arquivo chamado Alunos.csv com os seguintes dados (Veja uma amostra abaixo):
+
+Nome;Email
+Ana Maria Souza;ana.souza@bitbyte.com
+Carlos Eduardo Silva;carlos.silva@bitbyte.com
+Fernanda Lima;fernanda.lima@bitbyte.com
+João Pedro Santos;joao.santos@bitbyte.com
+
+E a estrutura da tabela Alunos no MySQL é:
+
+CREATE TABLE Alunos (
+    id_aluno INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100),
+    email VARCHAR(100)
+);
+
+Por favor, gere o comando MySQL para ser executado em um script do MYSQL WORKBENCH que importe os dados desse arquivo CSV para a tabela Alunos usando o MySQL Workbench.
+-- ==========================================================
+
+-- ======================================
+Estou tentando executar o comando de importação de dados de um arquivo CSV no MySQL Workbench, mas recebo a seguinte mensagem de erro:
+
+Error Code: 1290. The MySQL server is running with the --secure-file-priv option so it cannot execute this statement.
+
+Como posso resolver esse problema e permitir que o MySQL execute o comando de importação do arquivo CSV corretamente? Quais ajustes preciso fazer nas configurações do MySQL?
+-- ==================================================
+
+-- ===================================================
+Onde eu acho, no meu servidor WINDOWS, o diretório onde o MYSQL salva o arquivo my.ini?
+-- ===========================================================
+
+-- ================================
+Estou tentando importar os dados do arquivo `alunos.csv` para a tabela `Alunos`, mas estou enfrentando um problema. A primeira coluna do CSV contém o nome do aluno, enquanto a chave primária da tabela, chamada `id_aluno`, é um campo auto-incremento. Ao executar o processo de importação, recebo o seguinte erro:
+
+`Error Code: 1366. Incorrect integer value: 'Ana Maria Souza' for column 'id_aluno' at row 1.`
+
+O MySQL está tentando interpretar o nome do aluno como um valor para a coluna `id_aluno`, mas, como `id_aluno` é auto-incremento, por que preciso incluir esse campo no arquivo CSV? Além disso, como posso corrigir esse problema, garantindo que a coluna `nome` do CSV seja mapeada para o campo `nome` da tabela `Alunos` e a coluna `email` do CSV seja mapeada corretamente para o campo `email` da tabela `Alunos`?
+-- ======================================
+
+

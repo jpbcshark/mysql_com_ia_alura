@@ -1,0 +1,372 @@
+
+Exercícios para o aluno: Ana Maria Souza  
+Curso: Introdução à Programação  
+Questões
+1: O que é lógica computacional? : Conjunto de regras para resolver problemas . Nota: 9.90  
+2: Explique a importância da lógica em programação. : A lógica estrutura o raciocínio no desenvolvimento de software . Nota: 7.50  
+3: O que é um algoritmo? : Conjunto de passos para resolver problemas . Nota: 9.50  
+4: Qual a função de um algoritmo? : Resolver problemas organizando etapas . Nota: 7.00  
+5: O que é uma estrutura de controle? : Controle do fluxo de execução no programa . Nota: 9.00  
+6: Para que serve uma estrutura condicional? : Permite execução baseada em condições . Nota: 3.00  
+
+Exercícios para o aluno: Ana Maria Souza  
+Curso: Banco de Dados com MySQL  
+Questões:  
+1: O que é MySQL? : Sistema de gerenciamento de banco de dados relacional . Nota: 9.50  
+2: Para que serve o MySQL? : Serve para armazenar e organizar dados . Nota: 6.50  
+3: O que é modelagem de dados? : Definir estrutura para armazenamento de informações . Nota: 9.90  
+4: Qual é o objetivo da modelagem de dados? : Facilita acesso aos dados . Nota: 8.00  
+
+Exercícios para o aluno: Carlos Eduardo Silva  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Define o começo e o fim de um documento HTML . Nota: 9.90  
+2: Para que serve a tag <body>? : Contém o conteúdo exibido em uma página . Nota: 7.50  
+3: O que é CSS? : Estilo em HTML para aparência . Nota: 3.00  
+4: Como aplicar uma cor de fundo em CSS? : Usando background-color para definir a cor de fundo . Nota: 9.50  
+5: O que é design responsivo? : Layout que adapta-se ao dispositivo . Nota: 7.00  
+6: Como ajustar o layout para telas menores? : Aplicando media queries . Nota: 6.50  
+
+Exercícios para o aluno: Carlos Eduardo Silva  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Atribuindo um valor com nome = valor . Nota: 9.00  
+2: Para que serve uma variável? : Guardar dados durante execução . Nota: 8.00  
+3: O que é uma lista em Python? : Estrutura que guarda múltiplos valores . Nota: 9.90  
+4: Como acessar o primeiro item de uma lista? : Acessa com o índice 0 . Nota: 9.50  
+5: O que é uma função em Python? : Bloco de código que se pode reutilizar . Nota: 7.00  
+6: Como definir uma função em Python? : Usa def para definir uma função . Nota: 9.00  
+
+Exercícios para o aluno: Carlos Eduardo Silva  
+Curso: Inteligência Artificial com GEMINI  
+Questões:  
+1: O que é Inteligência Artificial? : Simulação de inteligência humana em máquinas . Nota: 9.90  
+2: Quais são os tipos de IA? : IA fraca, IA forte e IA super . Nota: 6.50  
+3: O que é aprendizado supervisionado? : Método para treino com dados . Nota: 8.00  
+4: Dê um exemplo de aprendizado supervisionado. : Identificação de imagem com rótulos . Nota: 9.50  
+5: Como a IA pode ajudar na automação? : Executa tarefas repetitivas com eficiência . Nota: 7.50  
+6: Quais as vantagens de usar IA na automação? : Ajuda a diminuir erros e aumentar eficiência . Nota: 9.90  
+
+Exercícios para o aluno: Fernanda Lima  
+Curso: Introdução à Programação  
+Questões:  
+1: O que é lógica computacional? : Conjunto de regras para solucionar problemas . Nota: 9.90  
+2: Explique a importância da lógica em programação. : A lógica organiza o raciocínio na programação . Nota: 7.50  
+3: O que é um algoritmo? : Passos ordenados para resolver problemas . Nota: 9.00  
+4: Qual a função de um algoritmo? : Método para resolver problemas de forma estruturada . Nota: 6.50  
+5: O que é uma estrutura de controle? : Controle do fluxo do programa . Nota: 9.50  
+6: Para que serve uma estrutura condicional? : Executa comandos baseados em condições . Nota: 9.90  
+
+Exercícios para o aluno: Fernanda Lima  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Indica o início e o final de uma página HTML . Nota: 8.00  
+2: Para que serve a tag <body>? : Parte visível do conteúdo na web . Nota: 3.00  
+3: O que é CSS? : CSS estiliza documentos HTML . Nota: 7.00  
+4: Como aplicar uma cor de fundo em CSS? : Define cor de fundo usando background-color . Nota: 9.00  
+5: O que é design responsivo? : Layout adaptável ao dispositivo . Nota: 9.90  
+6: Como ajustar o layout para telas menores? : Aplicar media queries para telas pequenas . Nota: 9.50  
+
+Exercícios para o aluno: Fernanda Lima  
+Curso: Machine Learning Aplicado  
+Questões:  
+1: O que é Machine Learning? : Análise de dados automatizada para criar modelos . Nota: 6.50  
+2: Para que serve o Machine Learning? : Para análise de padrões e previsões . Nota: 9.00  
+3: Por que é importante preparar dados? : Preparação melhora a precisão dos modelos . Nota: 4.50  
+4: Quais técnicas são usadas na preparação de dados? : Limpeza, normalização e transformação . Nota: 9.90  
+5: Quais são os tipos de modelos de ML? : Modelos com aprendizado supervisionado e reforço . Nota: 7.50  
+6: Como avaliar a performance de um modelo? : Usando precisão, recall e acurácia . Nota: 9.50  
+
+Exercícios para o aluno: Mariana Oliveira  
+Curso: Introdução à Programação  
+Questões:  
+1: O que é lógica computacional? : Conjunto de regras para resolver problemas . Nota: 9.50  
+2: Explique a importância da lógica em programação. : Ajuda a estruturar o raciocínio lógico em programação . Nota: 7.00  
+3: O que é um algoritmo? : Uma sequência de instruções para resolver problemas . Nota: 9.00  
+4: Qual a função de um algoritmo? : Usado para organizar tarefas . Nota: 4.00  
+5: O que é uma estrutura de controle? : Controle o fluxo do programa . Nota: 6.50  
+6: Para que serve uma estrutura condicional? : Executa comandos conforme a condição . Nota: 9.90  
+
+Exercícios para o aluno: Mariana Oliveira  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Atribuição de um valor com nome = valor . Nota: 7.50  
+2: Para que serve uma variável? : Salva dados temporários durante o programa . Nota: 9.00  
+3: O que é uma lista em Python? : Uma estrutura para armazenar vários valores . Nota: 8.00  
+4: Como acessar o primeiro item de uma lista? : Primeiro item com índice 1 . Nota: 3.50  
+5: O que é uma função em Python? : Função reutilizável para blocos de código . Nota: 9.50  
+6: Como definir uma função em Python? : Definida com a palavra-chave def . Nota: 9.90  
+
+Exercícios para o aluno: Mariana Oliveira  
+Curso: Machine Learning Aplicado  
+Questões:  
+1: O que é Machine Learning? : Método que constrói modelos para análise de dados . Nota: 6.50  
+2: Para que serve o Machine Learning? : Detectar padrões e prever com dados . Nota: 9.00  
+3: Por que é importante preparar dados? : Essencial para melhorar a precisão dos modelos . Nota: 2.50  
+4: Quais técnicas são usadas na preparação de dados? : Usa limpeza e transformação de dados . Nota: 9.50  
+5: Quais são os tipos de modelos de ML? : Modelos que aprendem com supervisão ou sem . Nota: 7.00  
+6: Como avaliar a performance de um modelo? : Usa acurácia, precisão e recall para avaliar . Nota: 9.90  
+
+Exercícios para o aluno: Ricardo Almeida  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Define o início e o fim de uma página HTML . Nota: 7.00  
+2: Para que serve a tag <body>? : Mostra o conteúdo visível na página . Nota: 6.50  
+3: O que é CSS? : Cascading Style Sheets, usado para estilizar HTML . Nota: 9.50  
+4: Como aplicar uma cor de fundo em CSS? : A propriedade de cor de fundo se chama background . Nota: 3.00  
+5: O que é design responsivo? : Design que adapta a visualização para diferentes dispositivos . Nota: 8.00  
+6: Como ajustar o layout para telas menores? : Utiliza media queries para ajustar o layout . Nota: 9.90  
+
+Exercícios para o aluno: Ricardo Almeida  
+Curso: Inteligência Artificial com GEMINI  
+Questões:  
+1: O que é Inteligência Artificial? : Simula a inteligência humana em sistemas . Nota: 7.50  
+2: Quais são os tipos de IA? : IA fraca, IA forte e superinteligente . Nota: 2.50  
+3: O que é aprendizado supervisionado? : Treina com dados rotulados para fazer previsões . Nota: 9.00  
+4: Dê um exemplo de aprendizado supervisionado. : Exemplo é classificação de imagens com rótulos . Nota: 9.50  
+5: Como a IA pode ajudar na automação? : Automatização de processos rotineiros . Nota: 6.50  
+6: Quais as vantagens de usar IA na automação? : Ajuda a tornar as tarefas mais eficientes . Nota: 4.00  
+
+Exercícios para o aluno: Camila Pereira  
+Curso: Banco de Dados com MySQL  
+Questões:  
+1: O que é MySQL? : Sistema de banco de dados para organizar informações . Nota: 7.00  
+2: Para que serve o MySQL? : Usado para gerenciar e armazenar dados . Nota: 9.50  
+3: O que é modelagem de dados? : Processo para planejar e definir a estrutura de dados . Nota: 9.90  
+4: Qual é o objetivo da modelagem de dados? : Organizar e facilitar o acesso aos dados armazenados . Nota: 6.50  
+
+Exercícios para o aluno: Camila Pereira  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Definir uma variável é atribuir um valor a um nome . Nota: 9.00  
+2: Para que serve uma variável? : Serve para guardar valores temporariamente . Nota: 7.50  
+3: O que é uma lista em Python? : Lista é uma estrutura que organiza valores . Nota: 9.00  
+4: Como acessar o primeiro item de uma lista? : Primeiro item acessado com índice 1 . Nota: 3.00  
+5: O que é uma função em Python? : Uma função é um bloco de código reutilizável . Nota: 9.50  
+6: Como definir uma função em Python? : Função começa com a palavra define . Nota: 2.50  
+
+Exercícios para o aluno: Camila Pereira  
+Curso: Machine Learning Aplicado  
+Questões:  
+1: O que é Machine Learning? : Análise de dados que automatiza previsões . Nota: 8.00  
+2: Para que serve o Machine Learning? : ML serve para identificar padrões em dados . Nota: 9.90  
+3: Por que é importante preparar dados? : Garantir a qualidade e precisão dos dados . Nota: 7.00  
+4: Quais técnicas são usadas na preparação de dados? : Limpar, normalizar e transformar dados . Nota: 9.00  
+5: Quais são os tipos de modelos de ML? : Tipos de ML: supervisionado e reforço . Nota: 6.50  
+6: Como avaliar a performance de um modelo? : Métricas: precisão e exatidão . Nota: 4.00  
+
+Exercícios para o aluno: Patricia Fernandes  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Define o início e o fim de uma página HTML . Nota: 9.20  
+2: Para que serve a tag <body>? : Exibe o conteúdo da página para o usuário . Nota: 8.50  
+3: O que é CSS? : Folhas de Estilo em Cascata para HTML . Nota: 9.00  
+4: Como aplicar uma cor de fundo em CSS? : Propriedade CSS background-color define o fundo . Nota: 7.50  
+5: O que é design responsivo? : Adapta o layout para dispositivos diferentes . Nota: 8.90  
+6: Como ajustar o layout para telas menores? : Media queries ajustam o layout para pequenas telas . Nota: 9.10  
+
+Exercícios para o aluno: Patricia Fernandes  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Usando nome = valor . Nota: 9.80  
+2: Para que serve uma variável? : Guarda informações temporárias durante o código . Nota: 8.30  
+3: O que é uma lista em Python? : Lista para armazenar vários valores juntos . Nota: 7.80  
+4: Como acessar o primeiro item de uma lista? : Utilizando índice 0 para acessar o primeiro item . Nota: 9.40  
+5: O que é uma função em Python? : Função é um bloco de código reutilizável . Nota: 9.00  
+6: Como definir uma função em Python? : Definido pela palavra-chave def em Python . Nota: 9.20  
+
+Exercícios para o aluno: Patricia Fernandes  
+Curso: Machine Learning Aplicado  
+Questões:  
+1: O que é Machine Learning? : Método para analisar dados e criar modelos . Nota: 8.60  
+2: Para que serve o Machine Learning? : Identificar padrões em dados e prever resultados . Nota: 8.00  
+3: Por que é importante preparar dados? : Assegura qualidade e consistência nos dados . Nota: 8.70  
+4: Quais técnicas são usadas na preparação de dados? : Limpeza, normalização e transformação de dados . Nota: 9.10  
+5: Quais são os tipos de modelos de ML? : Modelos supervisionados, não supervisionados, reforço . Nota: 9.50  
+6: Como avaliar a performance de um modelo? : Usando métricas como precisão e recall . Nota: 9.60  
+
+Exercícios para o aluno: Eduardo Costa  
+Curso: Introdução à Programação  
+Questões:  
+1: O que é lógica computacional? : Conjunto de regras para resolver problemas . Nota: 9.50  
+2: Explique a importância da lógica em programação. : Essencial para estruturar o raciocínio na programação . Nota: 8.20  
+3: O que é um algoritmo? : Passos para solucionar problemas de forma lógica . Nota: 9.30  
+4: Qual a função de um algoritmo? : Organiza a resolução de problemas em etapas . Nota: 7.80  
+5: O que é uma estrutura de controle? : Controla o fluxo de execução de um programa . Nota: 9.00  
+6: Para que serve uma estrutura condicional? : Permite executar comandos se uma condição for verdadeira . Nota: 9.10  
+
+Exercícios para o aluno: Eduardo Costa  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : nome = valor define uma variável em Python . Nota: 9.70  
+2: Para que serve uma variável? : Para armazenar informações temporárias no código . Nota: 8.50  
+3: O que é uma lista em Python? : Uma lista guarda vários valores juntos . Nota: 7.00  
+4: Como acessar o primeiro item de uma lista? : Usa índice zero para acessar o primeiro elemento . Nota: 9.80  
+5: O que é uma função em Python? : Bloco de código para uso repetido . Nota: 6.20  
+6: Como definir uma função em Python? : Define-se com a palavra-chave def no Python . Nota: 9.90  
+
+Exercícios para o aluno: Juliana Ramos  
+Curso: Introdução à Programação  
+Questões:  
+1: O que é lógica computacional? : Conjunto de regras para resolver problemas . Nota: 9.50  
+2: Explique a importância da lógica em programação. : Essencial para o raciocínio na programação . Nota: 8.00  
+3: O que é um algoritmo? : Passos organizados para resolver um problema . Nota: 9.30  
+4: Qual a função de um algoritmo? : Auxilia na resolução de problemas de forma estruturada . Nota: 6.50  
+5: O que é uma estrutura de controle? : Mecanismo que gerencia o fluxo do programa . Nota: 9.00  
+6: Para que serve uma estrutura condicional? : Comando que executa conforme uma condição . Nota: 9.20  
+
+Exercícios para o aluno: Juliana Ramos  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Delimita o início e o fim de um documento HTML . Nota: 9.70  
+2: Para que serve a tag <body>? : Exibe o conteúdo principal da página web . Nota: 8.30  
+3: O que é CSS? : Estilos em cascata para HTML . Nota: 4.00  
+4: Como aplicar uma cor de fundo em CSS? : Define a cor de fundo com background-color . Nota: 9.80  
+5: O que é design responsivo? : Adapta o layout ao dispositivo . Nota: 6.00  
+6: Como ajustar o layout para telas menores? : Ajusta o layout com media queries para telas menores . Nota: 5.00  
+
+Exercícios para o aluno: Juliana Ramos  
+Curso: Banco de Dados com MySQL  
+Questões:  
+1: O que é MySQL? : Gerenciador de banco de dados relacional . Nota: 9.90  
+2: Para que serve o MySQL? : Para organizar e acessar dados de forma estruturada . Nota: 8.70  
+3: O que é modelagem de dados? : Define a estrutura dos dados para armazenamento . Nota: 9.20  
+4: Qual é o objetivo da modelagem de dados? : Facilita a recuperação e organização de dados . Nota: 9.40  
+
+Exercícios para o aluno: Juliana Ramos  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : nome = valor . Nota: 9.00  
+2: Para que serve uma variável? : Armazena informações temporárias . Nota: 8.00  
+3: O que é uma lista em Python? : Lista que guarda múltiplos valores . Nota: 7.00  
+4: Como acessar o primeiro item de uma lista? : Acessa o primeiro item com índice 0 . Nota: 9.80  
+5: O que é uma função em Python? : Bloco de código reutilizável . Nota: 6.50  
+6: Como definir uma função em Python? : Definido com a palavra-chave def no Python . Nota: 9.90  
+
+Exercícios para o aluno: Marcelo Xavier  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Marca o início e o fim de um documento HTML . Nota: 9.50  
+2: Para que serve a tag <body>? : Contém todo o conteúdo visível da página . Nota: 9.40  
+3: O que é CSS? : Folhas de Estilo em Cascata para páginas HTML . Nota: 7.30  
+4: Como aplicar uma cor de fundo em CSS? : Usando o atributo background-color no CSS . Nota: 4.50  
+5: O que é design responsivo? : Adaptar o layout para o dispositivo . Nota: 6.50  
+6: Como ajustar o layout para telas menores? : Aplicando media queries no CSS . Nota: 9.60  
+
+Exercícios para o aluno: Marcelo Xavier  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Definindo uma variável com nome = valor . Nota: 9.30  
+2: Para que serve uma variável? : Armazenar dados temporários em uma variável . Nota: 9.20  
+3: O que é uma lista em Python? : Uma lista guarda múltiplos valores em uma variável . Nota: 6.80  
+4: Como acessar o primeiro item de uma lista? : Primeiro item acessado com índice 0 . Nota: 9.50  
+5: O que é uma função em Python? : Código que pode ser reutilizado . Nota: 6.70  
+6: Como definir uma função em Python? : Usando a função def para definir . Nota: 3.00  
+
+Exercícios para o aluno: Marcelo Xavier  
+Curso: Machine Learning Aplicado  
+Questões:  
+1: O que é Machine Learning? : Processo que usa dados para construir modelos . Nota: 7.50  
+2: Para que serve o Machine Learning? : Identificar padrões nos dados e prever . Nota: 9.10  
+3: Por que é importante preparar dados? : Garantir a qualidade e a consistência dos dados . Nota: 9.40  
+4: Quais técnicas são usadas na preparação de dados? : Limpeza, normalização, e transformação de dados . Nota: 9.60  
+5: Quais são os tipos de modelos de ML? : Modelos que podem ser supervisionados ou não . Nota: 7.00  
+6: Como avaliar a performance de um modelo? : Utilizar métricas como precisão e recall . Nota: 9.30  
+
+Exercícios para o aluno: Beatriz Lima  
+Curso: Inteligência Artificial com GEMINI  
+Questões:  
+1: O que é Inteligência Artificial? : Simulação da inteligência humana em máquinas . Nota: 9.70  
+2: Quais são os tipos de IA? : Inteligência artificial pode ser fraca ou forte . Nota: 7.30  
+3: O que é aprendizado supervisionado? : Aprendizado com base em dados previamente classificados . Nota: 9.50  
+4: Dê um exemplo de aprendizado supervisionado. : Reconhecimento de imagens usando rótulos . Nota: 7.00  
+5: Como a IA pode ajudar na automação? : IA pode automatizar tarefas manuais . Nota: 9.30  
+6: Quais as vantagens de usar IA na automação? : Reduzindo a carga de trabalho e melhorando a precisão . Nota: 7.50 
+
+Exercícios para o aluno: Renato Cardoso  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Definir com nome = valor . Nota: 9.50  
+2: Para que serve uma variável? : Guardar dados temporários durante o programa . Nota: 9.30  
+3: O que é uma lista em Python? : Lista que contém vários valores . Nota: 7.20  
+4: Como acessar o primeiro item de uma lista? : Usando índice 0 para acessar o primeiro item . Nota: 9.40  
+5: O que é uma função em Python? : Código que pode ser reutilizado . Nota: 6.80  
+6: Como definir uma função em Python? : Função definida com def . Nota: 3.50  
+
+Exercícios para o aluno: Sofia Rocha  
+Curso: Introdução à Programação  
+Questões:  
+1: O que é lógica computacional? : Conjunto de regras para resolver problemas . Nota: 9.50  
+2: Explique a importância da lógica em programação. : Importante para estruturar o pensamento lógico em programação . Nota: 7.00  
+3: O que é um algoritmo? : Passos para resolver problemas específicos . Nota: 9.20  
+4: Qual a função de um algoritmo? : Ajuda a resolver problemas de forma organizada . Nota: 9.00  
+5: O que é uma estrutura de controle? : Controle o fluxo do programa . Nota: 4.50  
+6: Para que serve uma estrutura condicional? : Executa comandos de acordo com condições . Nota: 9.40  
+
+Exercícios para o aluno: Sofia Rocha  
+Curso: Desenvolvimento Web com HTML e CSS  
+Questões:  
+1: Qual é a função da tag <html>? : Marca o início e o fim de um documento HTML . Nota: 9.30  
+2: Para que serve a tag <body>? : Armazena o conteúdo visível de uma página . Nota: 6.50  
+3: O que é CSS? : Folhas de estilo em cascata para HTML . Nota: 9.70  
+4: Como aplicar uma cor de fundo em CSS? : Atributo background-color define a cor . Nota: 3.80  
+5: O que é design responsivo? : Adapta o layout ao dispositivo usado . Nota: 7.40  
+6: Como ajustar o layout para telas menores? : Usando media queries para ajustar . Nota: 9.20  
+
+Exercícios para o aluno: Sofia Rocha  
+Curso: Programação em Python  
+Questões:  
+1: Como definir uma variável em Python? : Definir uma variável com nome = valor . Nota: 9.60  
+2: Para que serve uma variável? : Guardar dados temporários . Nota: 7.20  
+3: O que é uma lista em Python? : Lista de múltiplos valores . Nota: 6.80  
+4: Como acessar o primeiro item de uma lista? : Primeiro item acessado com índice 0 . Nota: 9.30  
+5: O que é uma função em Python? : Código que pode ser reutilizado . Nota: 9.50  
+6: Como definir uma função em Python? : Função definida com def . Nota: 3.90  
+
+Exercícios para o aluno: Sofia Rocha  
+Curso: Inteligência Artificial com GEMINI  
+Questões:  
+1: O que é Inteligência Artificial? : Simulação da inteligência humana . Nota: 9.70  
+2: Quais são os tipos de IA? : IA fraca, IA forte e superinteligência . Nota: 9.40  
+3: O que é aprendizado supervisionado? : Treinamento com dados rotulados . Nota: 9.30  
+4: Dê um exemplo de aprendizado supervisionado. : Classificação de imagens rotuladas . Nota: 9.60  
+5: Como a IA pode ajudar na automação? : Automação de tarefas repetitivas . Nota: 9.80  
+6: Quais as vantagens de usar IA na automação? : Aumenta a eficiência e reduz erros . Nota: 9.50  
+
+Exercícios para o aluno: Sofia Rocha  
+Curso: Machine Learning Aplicado  
+Questões:  
+1: O que é Machine Learning? : Criação de modelos analíticos . Nota: 6.90  
+2: Para que serve o Machine Learning? : Para encontrar padrões nos dados . Nota: 7.20  
+3: Por que é importante preparar dados? : Garantir qualidade e consistência . Nota: 9.20  
+4: Quais técnicas são usadas na preparação de dados? : Limpeza e transformação de dados . Nota: 7.10  
+5: Quais são os tipos de modelos de ML? : Modelos supervisionados e não supervisionados . Nota: 6.80  
+6: Como avaliar a performance de um modelo? : Acurácia e recall . Nota: 9.40  
+
+Exercícios para o aluno: Thiago Andrade  
+Curso: Introdução à Programação  
+questões:  
+1: O que é lógica computacional? : Conjunto de regras para resolver problemas . Nota: 9.50  
+2: Explique a importância da lógica em programação. : Estrutura o raciocínio em programação . Nota: 7.00  
+3: O que é um algoritmo? : Sequência de etapas para solucionar problemas . Nota: 9.00  
+4: Qual a função de um algoritmo? : Ajuda a resolver problemas organizando as etapas . Nota: 6.50  
+5: O que é uma estrutura de controle? : Controla a execução do programa . Nota: 6.00  
+6: Para que serve uma estrutura condicional? : Permite executar comandos dependendo das condições . Nota: 9.20  
+  
+Exercícios para o aluno: Thiago Andrade  
+Curso: Banco de Dados com MySQL  
+questões:  
+1: O que é MySQL? : Sistema de banco de dados relacional . Nota: 7.50  
+2: Para que serve o MySQL? : Organiza e acessa dados estruturados . Nota: 6.80  
+3: O que é modelagem de dados? : Definir estrutura para armazenar dados . Nota: 9.40  
+4: Qual é o objetivo da modelagem de dados? : Facilita a recuperação e organização dos dados . Nota: 9.10  
+  
+Exercícios para o aluno: Thiago Andrade  
+Curso: Inteligência Artificial com GEMINI  
+questões:  
+1: O que é Inteligência Artificial? : Simulação da inteligência humana em computadores . Nota: 9.80  
+2: Quais são os tipos de IA? : Inteligência artificial fraca, forte e superinteligente . Nota: 9.60  
+3: O que é aprendizado supervisionado? : Treinamento com dados já rotulados . Nota: 7.20  
+4: Dê um exemplo de aprendizado supervisionado. : Classificação de fotos com etiquetas . Nota: 8.00  
+5: Como a IA pode ajudar na automação? : Automatização de tarefas repetitivas para eficiência . Nota: 6.50  
+6: Quais as vantagens de usar IA na automação? : Reduz os erros e melhora a eficiência humana . Nota: 9.90

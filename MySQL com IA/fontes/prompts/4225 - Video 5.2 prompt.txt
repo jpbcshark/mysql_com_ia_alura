@@ -1,0 +1,32 @@
+-- ================================
+Tenho a consulta abaixo para obter dados de temporaria_fichas_alunos_desnormalizada, alunos, e exercicios:
+
+[CONSULTA]
+
+Agora, quero expandir essa consulta fazendo um JOIN adicional com a tabela respostas, que possui os campos id_resposta, id_aluno, e id_exercicio. O objetivo é trazer também o valor de id_resposta para o resultado final, associando-o com id_aluno e id_exercicio.
+
+Poderia me ajudar a modificar essa consulta para incluir o id_resposta da tabela respostas?
+-- =================================================================
+
+-- ===================
+Tenho a consulta SQL abaixo para obter dados de temporaria_fichas_alunos_desnormalizada, alunos, exercicios, e respostas:
+
+[CONSULTA]
+
+Agora, preciso de ajuda para implementar uma lógica que salve ou atualize os dados na tabela "notas":
+
+Crie uma procedure que salve em um cursor a consulta acima e depois percorra linha a linha.
+A cada interação do looping teste se a id_resposta existe na tabela de notas.
+Se existir faça a substituição apenas do valor do campo valor_nota da tabela nota com o campo nota vindo da consulta.
+Se id_resposta não existir inclua uma nova linha na tabela resposta respeitando a seguinte relação:
+
+id_resposta --> id_resposta
+nota --> valor_nota
+
+Pode me ajudar a implementar essa lógica através de uma procedure?
+
+Observação: o campo nota é uma string representando um valor decimal com duas casas, enquanto o campo valor_nota na tabela respostas é do tipo DOUBLE.
+É necessário fazer esta conversão.
+
+Poderia fornecer o código SQL necessário para implementar essa lógica?
+-- ===================================

@@ -1,0 +1,30 @@
+{
+    "nome": "Sofia Rocha",
+    "matricula": [
+        {
+            "curso": "Desenvolvimento Web com HTML e CSS",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Inteligência Artificial com GEMINI",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Introdução à Programação",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        },
+        {
+            "curso": "Machine Learning Aplicado",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        },
+        {
+            "curso": "Programação em Python",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        }
+    ]
+}

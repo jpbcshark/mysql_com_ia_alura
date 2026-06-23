@@ -1,0 +1,47 @@
+
+-- ====================================================
+Tenho uma coleção de arquivos JSON contendo informações sobre alunos e suas matrículas. Cada arquivo segue a estrutura:
+
+{
+    "nome": "Ana Maria Souza",
+    "matricula": [
+        {
+            "curso": "Banco de Dados com MySQL",
+            "data_matricula": "2023-01-01",
+            "tipo": "Especial"
+        },
+        {
+            "curso": "Introdução à Programação",
+            "data_matricula": "2023-01-01",
+            "tipo": "Regular"
+        }
+    ]
+}
+
+Quero carregar esses dados para uma tabela de matrículas no MySQL, aplicando a seguinte lógica:
+
+Leitura dos Dados JSON: Cada arquivo JSON representa uma matrícula separada localizada em um diretório específico.
+
+Obtenção dos IDs:
+
+Usar a propriedade "nome" para buscar o id_aluno correspondente na tabela alunos através do campo nome.
+Usar a propriedade "curso" para buscar o id_curso correspondente na tabela cursos pelo campo nome_curso.
+
+Extração e Manipulação de Dados:
+
+Extrair "data_matricula" e "tipo" para os campos data_matricula e tipo_matricula na tabela matriculas.
+Caso id_curso, id_aluno, e data_matricula já existam na tabela matriculas, fazer um UPDATE do campo tipo_matricula.
+Caso contrário, realizar um INSERT de um novo registro com esses valores.
+Objetivo: Solicito um código para fazer este processo.
+-- ======================================================
+
+-- ==================================
+Gostaria de configurar um ambiente de desenvolvimento utilizando o VS Code para executar o programa Python sugerido por você. Poderia me ajudar com os seguintes passos?
+
+Como instalar o Python no meu computador? 
+Como instalar o Visual Studio Code (VS Code) no meu computador?
+Como configurar o VS Code para trabalhar com Python?
+Quais são as bibliotecas necessárias para rodar o programa sugerido e como instalá-las no ambiente do VS Code?
+Como configurar o VS Code para garantir que ele reconheça as bibliotecas instaladas e possa executar o código corretamente?
+-- ===================================
+

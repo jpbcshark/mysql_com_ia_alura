@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<curso nome="Machine Learning Aplicado">
+    <secao numero="1" nome="Introdução ao Machine Learning">
+        <exercicio>
+            <pergunta>Para que serve o Machine Learning?</pergunta>
+            <resposta_inicial>Identificar padrões e fazer previsões com dados</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>O que é Machine Learning?</pergunta>
+            <resposta_inicial>Método de análise de dados que automatiza a criação de modelos analíticos</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="2" nome="Preparação de Dados">
+        <exercicio>
+            <pergunta>Por que é importante preparar dados?</pergunta>
+            <resposta_inicial>Para garantir a qualidade e consistência dos dados para modelos</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Quais técnicas são usadas na preparação de dados?</pergunta>
+            <resposta_inicial>Limpeza de dados, normalização, e transformação</resposta_inicial>
+        </exercicio>
+    </secao>
+    <secao numero="3" nome="Modelos de Machine Learning">
+        <exercicio>
+            <pergunta>Quais são os tipos de modelos de ML?</pergunta>
+            <resposta_inicial>Modelos supervisionados, não supervisionados, e de reforço</resposta_inicial>
+        </exercicio>
+        <exercicio>
+            <pergunta>Como avaliar a performance de um modelo?</pergunta>
+            <resposta_inicial>Usando métricas como acurácia, precisão, e recall</resposta_inicial>
+        </exercicio>
+    </secao>
+</curso>
